@@ -129,15 +129,7 @@ namespace Avalonia.FreeDesktop.AtSpi
                 : new AtSpiNode(peer, server);
         }
 
-        internal static string GetAccessibleName(AutomationPeer peer)
-        {
-            var name = peer.GetName();
-            if (!string.IsNullOrWhiteSpace(name))
-                return name;
-
-            var visualTypeName = peer.GetClassName();
-            return string.IsNullOrWhiteSpace(visualTypeName) ? string.Empty : visualTypeName;
-        }
+        internal static string GetAccessibleName(AutomationPeer peer) => peer.GetName();
 
         internal void Attach(AtSpiNode? parent)
         {
