@@ -61,6 +61,7 @@
       "tests\\Avalonia.Controls.UnitTests\\Avalonia.Controls.UnitTests.csproj",
       "tests\\Avalonia.DesignerSupport.TestApp\\Avalonia.DesignerSupport.TestApp.csproj",
       "tests\\Avalonia.DesignerSupport.Tests\\Avalonia.DesignerSupport.Tests.csproj",
+      "tests\\Avalonia.FreeDesktop.AtSpi.UnitTests\\Avalonia.FreeDesktop.AtSpi.UnitTests.csproj",
       "tests\\Avalonia.Generators.Tests\\Avalonia.Generators.Tests.csproj",
       "tests\\Avalonia.Headless.XUnit.PerAssembly.UnitTests\\Avalonia.Headless.XUnit.PerAssembly.UnitTests.csproj",
       "tests\\Avalonia.Headless.XUnit.PerTest.UnitTests\\Avalonia.Headless.XUnit.PerTest.UnitTests.csproj",
